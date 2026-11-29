@@ -1,0 +1,37 @@
+artifact_path: file:C:/Users/kyle0/Desktop/MLOPs/SCSE3040-Lab/P14-retraining/mlruns/1/models/m-bc5ee52198904eaba8a8a9a64b8e3068/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.14
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.17.2
+model_id: m-bc5ee52198904eaba8a8a9a64b8e3068
+model_size_bytes: 8123
+model_uuid: m-bc5ee52198904eaba8a8a9a64b8e3068
+prompts: null
+run_id: c2b27a2a74c94eacbfc3f84c2af60b88
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "distance_km", "required": true}, {"type":
+    "double", "name": "prep_time_min", "required": true}, {"type": "double", "name":
+    "traffic_level", "required": true}, {"type": "double", "name": "rain", "required":
+    true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-29 13:24:42.848086'

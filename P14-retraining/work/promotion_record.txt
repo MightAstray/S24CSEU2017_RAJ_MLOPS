@@ -1,0 +1,11 @@
+PROMOTION RECORD -- delivery-time-model
+
+CHANGE    @champion moved from version 1 to version 2. Version 1 kept.
+WHY       Error alarm fired in week 7; error settled near 5.8 min (launch 1.92).
+DATA      Weeks 9-12 (480 train, 120 sealed holdout); 50% of trips over 12 km.
+FIX       Added highway_km; learned 1.82 min per km beyond 12.
+GATE      New 2.00 vs bar 2.41 and old 5.88 -> PROMOTE (under the bar on 996 of 1000 re-sits).
+FAIRNESS  Long trips 10.05 -> 2.20 min; short trips 1.62 -> 1.57.
+AFTER     Weeks 13-16 MAE 1.95 to 2.28; 4 of 4 weeks under the bar.
+ROLLBACK  client.set_registered_model_alias('delivery-time-model', 'champion', 1)
+APPROVED  ______________________  (a name and a date, not a team)
